@@ -1,0 +1,27 @@
+{
+ "about": "Creators the weekly outlier finder watches. status: active (scraped weekly), candidate (found by search, not yet watched), graduated (grew past 75k), inactive (no post in 60 days), dropped (off-brand or not found). Keep active creators calm and practical; no tactical/militant prepper content.",
+ "min_followers": 1000,
+ "max_followers": 50000,
+ "target_size": 30,
+ "auto_promote": true,
+ "discovery_keywords": [
+  "Krisenvorsorge",
+  "Notvorrat",
+  "Notfallrucksack",
+  "Stromausfall Vorsorge",
+  "Blackout vorbereiten",
+  "Notfallvorsorge Familie",
+  "emergency preparedness",
+  "emergency kit",
+  "power outage tips",
+  "preparedness for beginners",
+  "Erste Hilfe Tipps",
+  "Vorratskammer Tipps"
+ ],
+ "creators": [
+  {"platform": "instagram", "handle": "roguepreparedness", "status": "active", "why": "mom-run, neutral practical prepping (TruePrepper list, ~31k)"},
+  {"platform": "instagram", "handle": "preparedlikeamother", "status": "active", "why": "practical preparedness with small children"},
+  {"platform": "tiktok", "handle": "gotpreps", "status": "active", "why": "The Urban Prepper, humorous/meme format (~30k)"},
+  {"platform": "tiktok", "handle": "dad_dangerously", "status": "active", "why": "prepper dad, family angle (~54k, borderline)"}
+ ]
+}
