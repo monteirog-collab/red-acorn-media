@@ -1,0 +1,7 @@
+{
+ "run": "run1",
+ "at": "2026-12-16T16:42:33",
+ "error": "SCRAPECREATORS_API_KEY is not set",
+ "calls": 0,
+ "errors": []
+}
