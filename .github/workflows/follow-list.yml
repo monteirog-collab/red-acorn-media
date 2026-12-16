@@ -1,0 +1,23 @@
+name: follow-list (one-off)
+on:
+  push:
+    branches: [claude/project-thread-41ik1m]
+    paths: [research/follow-list/request.json]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python research/follow-list/verify.py research/follow-list/request.json
+        env:
+          SCRAPECREATORS_API_KEY: ${{ secrets.SCRAPECREATORS_API_KEY }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/follow-list/out
+          git commit -m "follow-list results" || exit 0
+          git push
