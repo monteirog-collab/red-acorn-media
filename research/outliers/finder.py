@@ -273,6 +273,8 @@ def main():
                 if vpf > t["best_vpf"]:
                     t["best_vpf"], t["best_post"] = round(vpf, 2), p
         ranked = sorted(tally.values(), key=lambda t: (t["best_vpf"] * (1 + 0.5 * (t["hits"] - 1))), reverse=True)
+        min_hits = wl.get("min_keyword_hits", 2)
+        ranked = [t for t in ranked if t["hits"] >= min_hits]
         for t in ranked[:15]:
             key = ("tiktok", t["handle"].lower())
             entry = {"handle": t["handle"], "followers": t["followers"], "hits": t["hits"],
