@@ -19,9 +19,172 @@
   "Vorratskammer Tipps"
  ],
  "creators": [
-  {"platform": "instagram", "handle": "roguepreparedness", "status": "active", "why": "mom-run, neutral practical prepping (TruePrepper list, ~31k)"},
-  {"platform": "instagram", "handle": "preparedlikeamother", "status": "active", "why": "practical preparedness with small children"},
-  {"platform": "tiktok", "handle": "gotpreps", "status": "active", "why": "The Urban Prepper, humorous/meme format (~30k)"},
-  {"platform": "tiktok", "handle": "dad_dangerously", "status": "active", "why": "prepper dad, family angle (~54k, borderline)"}
+  {
+   "platform": "instagram",
+   "handle": "roguepreparedness",
+   "status": "active",
+   "why": "mom-run, neutral practical prepping (TruePrepper list, ~31k)",
+   "misses": 0,
+   "followers": 74409
+  },
+  {
+   "platform": "instagram",
+   "handle": "preparedlikeamother",
+   "status": "active",
+   "why": "practical preparedness with small children",
+   "misses": 0,
+   "followers": 40662
+  },
+  {
+   "platform": "tiktok",
+   "handle": "gotpreps",
+   "status": "active",
+   "why": "The Urban Prepper, humorous/meme format (~30k)",
+   "misses": 0,
+   "followers": 40100
+  },
+  {
+   "platform": "tiktok",
+   "handle": "dad_dangerously",
+   "status": "active",
+   "why": "prepper dad, family angle (~54k, borderline)",
+   "misses": 0,
+   "followers": 60100
+  },
+  {
+   "platform": "tiktok",
+   "handle": "emy.herself",
+   "status": "active",
+   "followers": 1330,
+   "added": "2026-12-23",
+   "why": "search: emergency preparedness",
+   "misses": 0
+  },
+  {
+   "platform": "tiktok",
+   "handle": "kimiyasarah",
+   "status": "active",
+   "followers": 1814,
+   "added": "2026-12-23",
+   "why": "search: emergency kit",
+   "misses": 0
+  },
+  {
+   "platform": "tiktok",
+   "handle": "ginaarconti",
+   "status": "active",
+   "followers": 1353,
+   "added": "2026-12-23",
+   "why": "search: emergency kit, emergency preparedness, preparedness for beginners",
+   "misses": 0
+  },
+  {
+   "platform": "tiktok",
+   "handle": "veteran.prepper",
+   "status": "active",
+   "followers": 2558,
+   "added": "2026-12-23",
+   "why": "search: power outage tips",
+   "misses": 0
+  },
+  {
+   "platform": "tiktok",
+   "handle": "land.schafft.bayern",
+   "status": "active",
+   "followers": 1788,
+   "added": "2026-12-23",
+   "why": "search: Vorratskammer Tipps",
+   "misses": 0
+  },
+  {
+   "platform": "tiktok",
+   "handle": "lovingcamila",
+   "status": "inactive",
+   "followers": 9371,
+   "added": "2026-12-23",
+   "why": "search: emergency kit",
+   "misses": 0
+  },
+  {
+   "platform": "tiktok",
+   "handle": "readybird_official",
+   "status": "active",
+   "followers": 13500,
+   "added": "2026-12-23",
+   "why": "search: Notfallrucksack, Notfallvorsorge Familie, Notvorrat, Stromausfall Vorsorge, Vorratskammer Tipps",
+   "misses": 0
+  },
+  {
+   "platform": "tiktok",
+   "handle": "inspo_dior0",
+   "status": "inactive",
+   "followers": 1356,
+   "added": "2026-12-23",
+   "why": "search: emergency kit",
+   "misses": 0
+  },
+  {
+   "platform": "tiktok",
+   "handle": "mein_weg_durchs_leben",
+   "status": "active",
+   "followers": 2333,
+   "added": "2026-12-23",
+   "why": "search: Notfallvorsorge Familie",
+   "misses": 0
+  },
+  {
+   "platform": "tiktok",
+   "handle": "safekits",
+   "status": "active",
+   "followers": 6827,
+   "added": "2026-12-23",
+   "why": "search: power outage tips",
+   "misses": 0
+  },
+  {
+   "platform": "tiktok",
+   "handle": "evistwins",
+   "status": "inactive",
+   "followers": 17700,
+   "added": "2026-12-23",
+   "why": "search: Erste Hilfe Tipps",
+   "misses": 0
+  },
+  {
+   "platform": "tiktok",
+   "handle": "miramccarley",
+   "status": "active",
+   "followers": 13800,
+   "added": "2026-12-23",
+   "why": "search: Notfallrucksack",
+   "misses": 0
+  },
+  {
+   "platform": "tiktok",
+   "handle": "costcoscoopusa",
+   "status": "active",
+   "followers": 7901,
+   "added": "2026-12-23",
+   "why": "search: emergency preparedness, power outage tips",
+   "misses": 0
+  },
+  {
+   "platform": "tiktok",
+   "handle": "realityrules3d",
+   "status": "active",
+   "followers": 22800,
+   "added": "2026-12-23",
+   "why": "search: Erste Hilfe Tipps",
+   "misses": 0
+  },
+  {
+   "platform": "tiktok",
+   "handle": "eisigerhhv",
+   "status": "inactive",
+   "followers": 1543,
+   "added": "2026-12-23",
+   "why": "search: Erste Hilfe Tipps",
+   "misses": 0
+  }
  ]
 }
