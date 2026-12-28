@@ -24,7 +24,7 @@
    "handle": "roguepreparedness",
    "status": "active",
    "why": "mom-run, neutral practical prepping (TruePrepper list, ~31k)",
-   "misses": 0,
+   "misses": 1,
    "followers": 74360
   },
   {
@@ -32,7 +32,7 @@
    "handle": "preparedlikeamother",
    "status": "active",
    "why": "practical preparedness with small children",
-   "misses": 0,
+   "misses": 1,
    "followers": 40640
   },
   {
@@ -40,7 +40,7 @@
    "handle": "gotpreps",
    "status": "active",
    "why": "The Urban Prepper, humorous/meme format (~30k)",
-   "misses": 0,
+   "misses": 1,
    "followers": 40100
   },
   {
@@ -48,7 +48,7 @@
    "handle": "dad_dangerously",
    "status": "active",
    "why": "prepper dad, family angle (~54k, borderline)",
-   "misses": 0,
+   "misses": 1,
    "followers": 60100
   },
   {
@@ -58,7 +58,7 @@
    "followers": 1332,
    "added": "2026-12-23",
    "why": "search: emergency preparedness",
-   "misses": 0
+   "misses": 1
   },
   {
    "platform": "tiktok",
@@ -67,7 +67,7 @@
    "followers": 1816,
    "added": "2026-12-23",
    "why": "search: emergency kit",
-   "misses": 0
+   "misses": 1
   },
   {
    "platform": "tiktok",
@@ -76,7 +76,7 @@
    "followers": 1356,
    "added": "2026-12-23",
    "why": "search: emergency kit, emergency preparedness, preparedness for beginners",
-   "misses": 0
+   "misses": 1
   },
   {
    "platform": "tiktok",
@@ -85,7 +85,7 @@
    "followers": 2574,
    "added": "2026-12-23",
    "why": "search: power outage tips",
-   "misses": 0
+   "misses": 1
   },
   {
    "platform": "tiktok",
@@ -94,7 +94,7 @@
    "followers": 1795,
    "added": "2026-12-23",
    "why": "search: Vorratskammer Tipps",
-   "misses": 0
+   "misses": 1
   },
   {
    "platform": "tiktok",
@@ -112,7 +112,7 @@
    "followers": 13800,
    "added": "2026-12-23",
    "why": "search: Notfallrucksack, Notfallvorsorge Familie, Notvorrat, Stromausfall Vorsorge, Vorratskammer Tipps",
-   "misses": 0
+   "misses": 1
   },
   {
    "platform": "tiktok",
@@ -130,7 +130,7 @@
    "followers": 2334,
    "added": "2026-12-23",
    "why": "search: Notfallvorsorge Familie",
-   "misses": 0
+   "misses": 1
   },
   {
    "platform": "tiktok",
@@ -139,7 +139,7 @@
    "followers": 6828,
    "added": "2026-12-23",
    "why": "search: power outage tips",
-   "misses": 0
+   "misses": 1
   },
   {
    "platform": "tiktok",
@@ -157,7 +157,7 @@
    "followers": 14300,
    "added": "2026-12-23",
    "why": "search: Notfallrucksack",
-   "misses": 0
+   "misses": 1
   },
   {
    "platform": "tiktok",
@@ -166,7 +166,7 @@
    "followers": 8083,
    "added": "2026-12-23",
    "why": "search: emergency preparedness, power outage tips",
-   "misses": 0
+   "misses": 1
   },
   {
    "platform": "tiktok",
@@ -175,7 +175,7 @@
    "followers": 24200,
    "added": "2026-12-23",
    "why": "search: Erste Hilfe Tipps",
-   "misses": 0
+   "misses": 1
   },
   {
    "platform": "tiktok",
@@ -193,7 +193,7 @@
    "followers": 2190,
    "added": "2026-12-28",
    "why": "search: emergency preparedness",
-   "misses": 0
+   "misses": 1
   },
   {
    "platform": "tiktok",
@@ -202,7 +202,7 @@
    "followers": 7264,
    "added": "2026-12-28",
    "why": "search: emergency kit",
-   "misses": 0
+   "misses": 1
   },
   {
    "platform": "tiktok",
@@ -211,7 +211,7 @@
    "followers": 2357,
    "added": "2026-12-28",
    "why": "search: power outage tips",
-   "misses": 0
+   "misses": 1
   },
   {
    "platform": "tiktok",
@@ -220,52 +220,57 @@
    "followers": 1740,
    "added": "2026-12-28",
    "why": "search: power outage tips",
-   "misses": 0
+   "misses": 1
   },
   {
    "platform": "tiktok",
    "handle": "giselle_elena99",
-   "status": "active",
+   "status": "dropped",
    "followers": 10900,
    "added": "2026-12-28",
    "why": "search: emergency kit",
-   "misses": 1
+   "misses": 2,
+   "note": "not found twice"
   },
   {
    "platform": "tiktok",
    "handle": "nader_loves_krypton",
-   "status": "active",
+   "status": "dropped",
    "followers": 1002,
    "added": "2026-12-28",
    "why": "search: Vorratskammer Tipps",
-   "misses": 1
+   "misses": 2,
+   "note": "not found twice"
   },
   {
    "platform": "tiktok",
    "handle": "ottosradar",
-   "status": "active",
+   "status": "dropped",
    "followers": 6034,
    "added": "2026-12-28",
    "why": "search: Krisenvorsorge",
-   "misses": 1
+   "misses": 2,
+   "note": "not found twice"
   },
   {
    "platform": "tiktok",
    "handle": "simonedealba",
-   "status": "active",
+   "status": "dropped",
    "followers": 16231,
    "added": "2026-12-28",
    "why": "search: emergency preparedness",
-   "misses": 1
+   "misses": 2,
+   "note": "not found twice"
   },
   {
    "platform": "tiktok",
    "handle": "mamafragtki",
-   "status": "active",
+   "status": "dropped",
    "followers": 5540,
    "added": "2026-12-28",
    "why": "search: Notfallvorsorge Familie",
-   "misses": 1
+   "misses": 2,
+   "note": "not found twice"
   }
  ]
 }
