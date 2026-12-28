@@ -244,8 +244,8 @@ def main():
     # discovery: monthly, or whenever fewer than target creators are active
     active = [c for c in wl["creators"] if c.get("status") == "active"]
     last = state.get("last_discovery")
-    due = FORCE_DISCOVERY or len(active) < wl["target_size"] or not last or \
-        (today - dt.date.fromisoformat(last)).days >= 28
+    # monthly only: filling the list weekly burned the free credits
+    due = FORCE_DISCOVERY or not last or (today - dt.date.fromisoformat(last)).days >= 28
     if due:
         known = {(c["platform"], c["handle"].lower()) for c in wl["creators"]}
         tally = {}
